@@ -1,10 +1,10 @@
 import telebot
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
-from config import token
+from config import TOKEN
 from logic import *
 
-bot = telebot.TeleBot(token)
+bot = telebot.TeleBot(TOKEN)
 
 
 @bot.message_handler(commands=["start"])
